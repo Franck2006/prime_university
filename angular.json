@@ -26,10 +26,9 @@
             "tsConfig": "tsconfig.app.json",
             "inlineStyleLanguage": "scss",
             "assets": [
-              {
-                "glob": "**/*",
-                "input": "public"
-              }
+              "redirects",
+              "assets",
+              "favicon"
             ],
             "styles": [
               "src/styles.scss"
